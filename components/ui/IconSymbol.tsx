@@ -13,6 +13,10 @@ const MAPPING = {
   'paperplane.fill': 'send',
   'chevron.left.forwardslash.chevron.right': 'code',
   'chevron.right': 'chevron-right',
+  'contact' : 'contact-support',
+  'favourite' : 'favorite-outline',
+  'event' : 'event',
+  'filter' : 'filter-alt',
 } as Partial<
   Record<
     import('expo-symbols').SymbolViewProps['name'],
